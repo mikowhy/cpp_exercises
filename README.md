@@ -2,7 +2,7 @@
 
 **Nie znasz jeszcze C++?** Zacznij od **[Poradnika dla początkujących](PORADNIK.md)** — wyjaśnia `main`, `#include`, pętle `for`, funkcje, `if` i resztę używaną w zadaniach.
 
-**Operacje na tekstach** (`char`, `std::string`) — ściąga z listą operacji i snippetami kodu: **[STRINGI.md](STRINGI.md)**
+**Operacje na tekstach** (`char`, `std::string`) — ściąga z listą operacji i snippetami kodu: **[STRINGI.md](STRINGS/STRINGI.md)**
 
 0. Napisz program wypisujący na ekran tekst `Hello, World!` — najprostsze zadanie na start; uczy `#include`, `main()` i `std::cout`.
 

@@ -7,7 +7,7 @@ Każdy przykład to gotowy program — skopiuj do pliku `.cpp`, skompiluj i uruc
 g++ -std=c++17 -Wall plik.cpp -o prog && ./prog
 ```
 
-Potrzebne `#include`: `<string>` dla `std::string`, `<cctype>` dla funkcji znaków, `<sstream>` dla podziału na słowa. Zasada ogólna: `#include` — patrz [PORADNIK.md](PORADNIK.md), sekcja 3.
+Potrzebne `#include`: `<string>` dla `std::string`, `<cctype>` dla funkcji znaków, `<sstream>` dla podziału na słowa. Zasada ogólna: `#include` — patrz [PORADNIK.md](../PORADNIK.md), sekcja 3.
 
 ---
 
@@ -357,3 +357,21 @@ int main() {
 - **`size()` to `size_t` (liczba bez znaku)** — porównanie z `int` daje ostrzeżenie `-Wsign-compare`. Dlatego w pętlach pisz `size_t i`.
 - **Polskie znaki w `std::string`** — litera `ą` zajmuje w UTF-8 **2 bajty**, więc `"ą"` ma `size()` równe 2. `size()` i `s[i]` liczą bajty, nie litery.
 - **`cin >>` a `getline`** — po `cin >>` zostaje Enter w buforze; zobacz sekcję 3.
+
+---
+
+## 12. Ćwiczenia
+
+Każde ćwiczenie to osobny plik w tym katalogu. W pliku jest opis zadania i szkielet funkcji z `TODO` — uzupełnij go i uruchom.
+
+1. [Wszystkie litery na wielkie](01_wielkie_litery.cpp) — `"ala ma kota"` → `"ALA MA KOTA"`
+2. [Wszystkie litery na małe](02_male_litery.cpp) — `"ALA MA KOTA"` → `"ala ma kota"`
+3. [Pierwsze litery słów na wielkie](03_pierwsze_litery_wielkie.cpp) — `"ala ma kota"` → `"Ala Ma Kota"`
+4. [Usuń podwójne spacje](04_usun_podwojne_spacje.cpp) — `"Ala   ma  kota"` → `"Ala ma kota"`
+5. [Odwróć tekst](05_odwroc_tekst.cpp) — `"kot"` → `"tok"`
+6. [Licz samogłoski](06_licz_samogloski.cpp) — `"Ala ma kota"` → `5`
+7. [Palindrom](07_palindrom.cpp) — `"kajak"` → tak, `"kot"` → nie
+8. [Licz słowa](08_licz_slowa.cpp) — `"Ala   ma kota"` → `3`
+9. [Najdłuższe słowo](09_najdluzsze_slowo.cpp) — `"Ala ma kota i psa"` → `"kota"`
+10. [Szyfr Cezara](10_szyfr_cezara.cpp) — `"abc XYZ"`, przesunięcie `3` → `"def ABC"`
+11. [Usuń znaki interpunkcyjne i spacje](11_usun_znaki_interpunkcyjne.cpp) — `"Ala, ma kota!"` → `"Alamakota"`
